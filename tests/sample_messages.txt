@@ -1,0 +1,4 @@
+HELLO CRC
+The quick brown fox jumps over the lazy dog
+1011001110
+0101010101010101
